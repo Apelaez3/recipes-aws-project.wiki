@@ -25,3 +25,10 @@ Distribuye el tráfico entre instancias EC2, mejora la disponibilidad y facilita
 Base de datos NoSQL optimizada para almacenar recetas con alto rendimiento y escalabilidad automática.
 
 Estos servicios trabajan en conjunto para ofrecer una infraestructura eficiente, segura y optimizada para la aplicación. 🚀
+
+---
+
+Captura de pantalla del despliegue en AWS
+
+![image](https://github.com/user-attachments/assets/3a17ffc9-a05b-45c4-9cc1-cdd4296fe98d)
+
